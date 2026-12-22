@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> form</title>
+</head>
+<link rel="stylesheet" href="styles.css">
+<body>
+    <div class="brand header">
+    <img src="image.png" alt="sharon's closet logo" class="logo">
+    </DIv>
+ <form action="ts.html" method="get">
+    <label for="NAME">NAME:</label>
+    <input type="text" id="NAME" NAME="NAME"required placeholder="JOHN DOE">
+    <BR>
+    <label for="EMAIL">EMAIL:</label>
+    <input type="email" id="EMAIL" NAME="EMAIL"required placeholder="johndoe@gmail.com">
+    <br>
+    <Label for="PHONE"> PHONE NUMBER:</Label>
+    <input type="tel" id="PHONE" name="phone"required maxlength="11" placeholder="09057282929">
+    <br>
+     <label for="PASSWORD">PASSWORD</label>
+    <INPut type="password" id="PASSWORD" NAME="PASSWORD" required placeholder="Create a strong password" autocomplete="new-password"></INPut>
+    <br>
+    <label for="date of birth"> DATE OF BIRTH</label>
+    <INput type="date" id="date of birth" name="date of birth"></INput>
+    <label for="GENDER">GENDER:</label>
+    <SElect id=" gender" name="gender">
+        <OPtion value="FEMALE"> FEMALE</OPtion>
+        <OPtion value="MALE"> MALE</OPtion>
+        <OPTion value="RATHER NOT SAY"> RATHER NOT SAY</OPTion>
+    </SElect>
+   <label for="state">STATE / REGION:</label>
+<select id="state" name="state" required>
+    <option value="" disabled selected>Select your state</option>
+    <option value="Abia">Abia</option>
+    <option value="Adamawa">Adamawa</option>
+    <option value="Akwa Ibom">Akwa Ibom</option>
+    <option value="Anambra">Anambra</option>
+    <option value="Bauchi">Bauchi</option>
+    <option value="Bayelsa">Bayelsa</option>
+    <option value="Benue">Benue</option>
+    <option value="Borno">Borno</option>
+    <option value="Cross River">Cross River</option>
+    <option value="Delta">Delta</option>
+    <option value="Ebonyi">Ebonyi</option>
+    <option value="Edo">Edo</option>
+    <option value="Ekiti">Ekiti</option>
+    <option value="Enugu">Enugu</option>
+    <option value="FCT">FCT (Abuja)</option>
+    <option value="Gombe">Gombe</option>
+    <option value="Imo">Imo</option>
+    <option value="Jigawa">Jigawa</option>
+    <option value="Kaduna">Kaduna</option>
+    <option value="Kano">Kano</option>
+    <option value="Katsina">Katsina</option>
+    <option value="Kebbi">Kebbi</option>
+    <option value="Kogi">Kogi</option>
+    <option value="Kwara">Kwara</option>
+    <option value="Lagos">Lagos</option>
+    <option value="Nasarawa">Nasarawa</option>
+    <option value="Niger">Niger</option>
+    <option value="Ogun">Ogun</option>
+    <option value="Ondo">Ondo</option>
+    <option value="Osun">Osun</option>
+    <option value="Oyo">Oyo</option>
+    <option value="Plateau">Plateau</option>
+    <option value="Rivers">Rivers</option>
+    <option value="Sokoto">Sokoto</option>
+    <option value="Taraba">Taraba</option>
+    <option value="Yobe">Yobe</option>
+    <option value="Zamfara">Zamfara</option>
+</select>
+  <details class="terms-toggle">
+    <summary>Read Terms and Conditions</summary>
+    <div class="terms-box">
+        <p><strong>No Refunds:</strong> All sales are final. We do not offer refunds once an order is confirmed or paid for.</p>
+        <p><strong>Sizing &amp; Exchanges:</strong> Check measurements before ordering. Exchanges are only considered for wrong or damaged items reported within 24 hours of delivery with proof of unboxing.</p>
+        <p><strong>Delivery &amp; Pickup:</strong> Nationwide dispatch fees depend on your state, city, and rider availability. Unclaimed or refused parcels may incur re-delivery charges.</p>
+        <p><strong>Account Info:</strong> Keep your contact details accurate so order updates and receipts reach you.</p>
+    </div>
+</details>
+
+<div class="terms-row">
+    <input type="checkbox" id="terms" name="terms" required>
+    <label for="terms">I have read and agree to the Terms and Conditions.</label>
+</div>
+  
+    <button type="submit" > REGISTER</button>
+ </form>
+
+</body> 
+</html>

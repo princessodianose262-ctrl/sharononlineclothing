@@ -1,0 +1,136 @@
+/* Overall page background and text */
+body {
+    background-color: #F4F8FB;
+    color: #1E3A5F;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.4;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Heading */
+h1, h3 {
+    text-align: center;
+    color: #1E3A5F;
+    font-size: 22px;
+    margin: 0 0 18px;
+}
+
+/* White card around the form */
+form {
+    background-color: #FFFFFF;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 25px;
+    border: 1px solid #CBDCEB;
+    border-radius: 10px;
+}
+
+/* Labels sit neatly above inputs */
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Text boxes and dropdown */
+input, select {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #1E3A5F;
+    background-color: #FFFFFF;
+    border: 1px solid #CBDCEB;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/* Terms checkbox row */
+.terms-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.terms-row input[type="checkbox"] {
+    width: auto;
+    margin-top: 2px;
+}
+
+.terms-row label {
+    margin: 0;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+/* Register button */
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #3B82C4;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Slight darker blue when hovering over the button */
+button:hover {
+    background-color: #2E6DA4;
+}
+/* Clickable Terms & Conditions box */
+.terms-toggle {
+    margin-top: 14px;
+    border: 1px solid #CBDCEB;
+    border-radius: 6px;
+    background-color: #F4F8FB;
+}
+
+.terms-toggle summary {
+    padding: 10px 12px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #1E3A5F;
+    cursor: pointer;
+}
+
+.terms-toggle .terms-box {
+    margin: 0;
+    border: none;
+    border-top: 1px solid #CBDCEB;
+    border-radius: 0 0 6px 6px;
+    max-height: 150px;
+    overflow-y: auto;
+    padding: 10px 12px;
+    font-size: 12px;
+    line-height: 1.45;
+    color: #1E3A5F;
+}
+
+.terms-box p {
+    margin: 0 0 8px;
+}
+
+.terms-box p:last-child {
+    margin-bottom: 0;
+}
+.brand-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.logo {
+  width: 130px;        /* adjust up or down if you want it bigger/smaller */
+  height: auto;
+  display: block;
+  margin: 0 auto;      /* centers the logo horizontally */
+}
+
